@@ -18,9 +18,9 @@ A place to keep all of our documentation and useful links for training.
 |[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT)|
 |[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)|
  
-## Training meeting minutes
+## Training meeting notes
 
-* Training leads meeting, 3rd April 2025
+* Training leads meeting, 3rd April 2025: [notes](Training-leads-meeting-‐-3rd-April-2025)
 
 ## Past lesson repositories
 |Lesson|Repository|Registration page|Last ran on|
