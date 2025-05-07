@@ -8,7 +8,7 @@ Main part of the first session was to go round and give everyone a chance to sha
 
 * [exercism](https://exercism.org/tracks) as a good resource for attendees to use to practise skills after the course.
 * possible use of UoM Qualtrics account for feedback questionnaires
-* [ref to follow]() as a language-agnostic tool to teach the basics needed as a pre-requisite for training
+* [hedy](https://www.hedy.org/) as a language-agnostic tool to teach the basics needed as a pre-requisite for training
 
 ## Topics for future discussion
 
