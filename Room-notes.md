@@ -2,7 +2,7 @@
 
 ### Good rooms
 
-Ellen Wilkinson A2.7
+- Ellen Wilkinson A2.7 - Used by Erdem 2025
 
 ### Bad rooms
 
@@ -10,4 +10,5 @@ Ellen Wilkinson A2.7
 ## Online
 
 Zoom - what we normally use for teaching but might be shutting down for UoM soon?
+
 Teams - what we nortmally use for work but soem people hate it and does it have breakouts?
