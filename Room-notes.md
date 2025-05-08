@@ -9,7 +9,7 @@
 
 ### Possible rooms
 
-- IT407 (top floor of IT building, accessible via walkway from Kilburn building), nice room but can only be booked via CS Ops (CSOps@manchester.ac.uk).
+- IT407 (top floor of IT building, accessible via walkway from Kilburn building), nice room but can only be booked via CS Ops (CSOps@manchester.ac.uk). Further note: Actually, it does seem to be on Resource Booker (in Computer Science Rooms as Kilburn_IT407) but whether this goes via CS Ops I'm not sure.
 
 ## Online
 
