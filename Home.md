@@ -5,6 +5,7 @@ A place to keep all of our documentation and useful links for training.
 
 * Main training induction info: [here](Training-induction) 
 * Software Carpentries workshops: [here](Software-Carpentries-workshops)
+* UoM funding for training development: [Innovation & Scholarship fund](https://www.staffnet.manchester.ac.uk/umitl/projects/innovation-and-scholarship-fund/)
 
 ## Current lesson repositories
 |Lesson|Repository|Registration page|
