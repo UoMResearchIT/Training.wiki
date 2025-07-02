@@ -26,7 +26,7 @@ There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/p
 
 * Training leads meeting, 29th May 2025: [notes](Training-leads-meeting-3-‐-29th-May-2025)
 * Training leads meeting, 8th May 2025: [notes](Training-leads-meeting-2-‐-8th-May-2025)
-* Training leads meeting, 3rd April 2025: [notes](Training-leads-meeting-‐-3rd-April-2025)
+* Training leads meeting, 3rd April 2025: [notes](Training-leads-meeting-1-‐-3rd-April-2025)
 
 https://github.com/UoMResearchIT/training/wiki/
 https://github.com/UoMResearchIT/training/wiki/
