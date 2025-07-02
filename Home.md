@@ -7,6 +7,9 @@ A place to keep all of our documentation and useful links for training.
 * Software Carpentries workshops: [here](Software-Carpentries-workshops)
 * UoM funding for training development: [Innovation & Scholarship fund](https://www.staffnet.manchester.ac.uk/umitl/projects/innovation-and-scholarship-fund/)
 
+## Stats for past courses
+There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/personal/nigel_green_manchester_ac_uk/_layouts/15/doc2.aspx?sourcedoc=%7BA3B91652-EDB8-4DB3-B260-4D843679F1C5%7D&file=Book.xlsx&action=editNew&mobileredirect=true&wdOrigin=EXCELONLINE.SHELL%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=9de3c66b-8e2a-4388-8eee-787d5febdfad&wdPreviousSessionSrc=AppHomeWeb&ct=1751382926476) with figures for 2023, 2024 and 2025 (WIP) that we can use to share numbers. This is tracking 'confirmed' status attendees, which I think is the best figure that we have available.
+
 ## Current lesson repositories
 |Lesson|Repository|Registration page|
 |----|----|----|
