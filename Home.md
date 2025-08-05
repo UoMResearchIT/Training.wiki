@@ -10,17 +10,17 @@ A place to keep all of our documentation and useful links for training.
 ## Stats for past courses
 There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/personal/nigel_green_manchester_ac_uk/_layouts/15/doc2.aspx?sourcedoc=%7BA3B91652-EDB8-4DB3-B260-4D843679F1C5%7D&file=Book.xlsx&action=editNew&mobileredirect=true&wdOrigin=EXCELONLINE.SHELL%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=9de3c66b-8e2a-4388-8eee-787d5febdfad&wdPreviousSessionSrc=AppHomeWeb&ct=1751382926476) with figures for 2023, 2024 and 2025 (WIP) that we can use to share numbers. This is tracking 'confirmed' status attendees, which I think is the best figure that we have available.
 
-## Current lesson repositories
-|Lesson|Repository|Registration page|
-|----|----|----|
-|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)
-|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)|
-|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex)|
-|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint)|
-|[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro)|
-|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata)|
-|[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT)|
-|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)|
+## Current lessons
+|Lesson|Repository|Registration page|Lead|
+|----|----|----|----|
+|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)||
+|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)||
+|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex)||
+|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint)||
+|[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro)||
+|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata)||
+|[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT)||
+|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)||
  
 ## Training meeting notes
 
