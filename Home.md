@@ -13,7 +13,7 @@ There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/p
 ## Current lessons
 |Lesson|Repository|Registration page|Lead|
 |----|----|----|----|
-|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)||
+|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)|Gerard|
 |[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)|Erdem|
 |LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex)||
 |[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint)|Nigel|
