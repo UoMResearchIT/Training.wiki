@@ -14,7 +14,7 @@ There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/p
 |Lesson|Repository|Registration page|Lead| 2025/26 dates |
 |----|----|----|----|---|
 |[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)|Gerard|. |
-|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)|Erdem|. |
+|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)|Erdem| 27th of October|
 |LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex)| Gerard/Martin Turner? |. |
 |[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint)| Emma/Jonny|. |
 |[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro)|Doug/Sarah|. |
