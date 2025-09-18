@@ -20,7 +20,7 @@ There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/p
 |[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro)|Doug/Sarah|. |
 |[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata)| Martin H |. |
 |[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT)| Chris/Francisco |03/11/2025-04/11/2025, In Person |
-|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)| Oliver/Francisco |. |
+|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person |
  
 ## Training meeting notes
 
