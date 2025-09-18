@@ -10,7 +10,10 @@ A place to keep all of our documentation and useful links for training.
 ## Stats for past courses
 There is a spreadsheet [here](https://livemanchesterac-my.sharepoint.com/:x:/r/personal/nigel_green_manchester_ac_uk/_layouts/15/doc2.aspx?sourcedoc=%7BA3B91652-EDB8-4DB3-B260-4D843679F1C5%7D&file=Book.xlsx&action=editNew&mobileredirect=true&wdOrigin=EXCELONLINE.SHELL%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=9de3c66b-8e2a-4388-8eee-787d5febdfad&wdPreviousSessionSrc=AppHomeWeb&ct=1751382926476) with figures for 2023, 2024 and 2025 (WIP) that we can use to share numbers. This is tracking 'confirmed' status attendees, which I think is the best figure that we have available.
 
-## [Current lessons](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/professional-and-technical-development/digital-skills/research-computing/)
+## Current lessons
+
+These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/professional-and-technical-development/digital-skills/research-computing/) as a central location everyone should be able to access.
+
 |Lesson|Repository|Registration page|Lead| 2025/26 dates |
 |----|----|----|----|---|
 |[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)|Gerard| 21/10/2025 online, 10/02/2026 online, 05/05/2026 online |
