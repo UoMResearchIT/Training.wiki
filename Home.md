@@ -39,3 +39,5 @@ https://github.com/UoMResearchIT/training/wiki/
 |Lesson|Repository|Registration page|Last ran on|
 |----|----|----|----|
 |[Automation and Make](https://swcarpentry.github.io/make-novice)|[Repo](https://github.com/swcarpentry/make-novice)|[Register](https://app.manchester.ac.uk/rmake)|19th Jan 2022|
+|R Shiny|[Repo](https://github.com/UoMResearchIT/r-shiny-course)|NA|2022|
+
