@@ -14,16 +14,16 @@ There is a [spreadsheet in the RIT Training OneDrive space](https://livemanchest
 
 These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/professional-and-technical-development/digital-skills/research-computing/) as a central location everyone should be able to access.
 
-|Lesson|Repository|Registration page|Lead| 2025/26 dates |
+|Lesson|Repository|Registration page (Training Catalogue code)|Lead| 2025/26 dates |
 |----|----|----|----|---|
-|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit)|Gerard| 21/10/2025 online, 10/02/2026 online, 05/05/2026 online |
-|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL)|Erdem| 27th of October|
-|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex)| Gerard/Martin Turner? |. |
-|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint)| Emma/Jonny| Thursday 09/10/2025, Online (Teams) <br> Tuesday 04/11/2025, Samuel Alexander A115 <br> Thursday 22/01/2026, Online (Teams) <br> Thursday 16/04/2026, Online (Teams) <br> Thursday 18/06/2026, Online (Teams)|
-|[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro)|Doug/Sarah|. |
-|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata)| Martin H |04-05/12/2025, Online <br>12-13/02/2026, In Person<br>11-12/06/2026, Online |
-|[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT)| Chris/Francisco |03/11/2025-04/11/2025, In Person |
-|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person |
+|[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit) (RGIT) |Gerard| 21/10/2025 online, 10/02/2026 online, 05/05/2026 online |
+|[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL) (RSHELL) |Erdem| 27th of October|
+|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex) (RLATEX)| Gerard/Martin Turner? |. |
+|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Emma/Jonny| Thursday 09/10/2025, Online (Teams) <br> Tuesday 04/11/2025, Samuel Alexander A115 <br> Thursday 22/01/2026, Online (Teams) <br> Thursday 16/04/2026, Online (Teams) <br> Thursday 18/06/2026, Online (Teams)|
+|[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro) (RPYTHONPRO) |Doug/Sarah|. |
+|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H |04-05/12/2025, Online <br>12-13/02/2026, In Person<br>11-12/06/2026, Online |
+|[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT) (RMATLABINT) | Chris/Francisco |03/11/2025-04/11/2025, In Person |
+|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person |
  
 ## Training meeting notes
 
@@ -38,6 +38,6 @@ https://github.com/UoMResearchIT/training/wiki/
 ## Past lesson repositories
 |Lesson|Repository|Registration page|Last ran on|
 |----|----|----|----|
-|[Automation and Make](https://swcarpentry.github.io/make-novice)|[Repo](https://github.com/swcarpentry/make-novice)|[Register](https://app.manchester.ac.uk/rmake)|19th Jan 2022|
+|[Automation and Make](https://swcarpentry.github.io/make-novice)|[Repo](https://github.com/swcarpentry/make-novice)|[Register](https://app.manchester.ac.uk/rmake) (RMAKE) |19th Jan 2022|
 |R Shiny|[Repo](https://github.com/UoMResearchIT/r-shiny-course)|NA|2022|
 
