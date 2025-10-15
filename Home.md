@@ -18,12 +18,16 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |----|----|----|----|---|
 |[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit) (RGIT) |Gerard| 21/10/2025 online, 10/02/2026 online, 05/05/2026 online |
 |[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL) (RSHELL) |Erdem| 27th of October|
-|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex) (RLATEX)| Gerard/Martin Turner? |. |
+|LaTeX|[Repo](https://github.com/gcapes/latex-course)|[Register](https://app.manchester.ac.uk/rlatex) (RLATEX)| Martin Turner |. |
 |[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Emma/Jonny| Thursday 09/10/2025, Online (Teams) <br> Tuesday 04/11/2025, Samuel Alexander A115 <br> Thursday 22/01/2026, Online (Teams) <br> Thursday 16/04/2026, Online (Teams) <br> Thursday 18/06/2026, Online (Teams)|
 |[Programming in Python](https://uomresearchit.github.io/programming_with_python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro) (RPYTHONPRO) |Doug/Sarah| Tuesday 11th November |
 |[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H |04-05/12/2025, Online <br>12-13/02/2026, In Person<br>11-12/06/2026, Online |
 |[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT) (RMATLABINT) | Chris/Francisco |03/11/2025-04/11/2025, In Person |
-|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person |
+|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person | 
+| Intro to HPC | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=5802&parentId=4) (RHPC) | George Leaver, Pen Richardson, Chris Grave | Tuesday 11/11/2025 10:00 - 16:00, Uni Place_5.210 |
+| Humanities - Introduction to iCSF & CSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=9763&parentId=4) (RHUMCOMPUTE) | RIT Platforms team | . |
+| Introduction to the CIR Ecosystem and Interactive Computing using the iCSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=8665&parentId=4) (RICSF) | Christopher Grave, Pen Richardson, George Leaver | . |
+| R on CSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=10308&parentId=4) (RRCSF) | Chris Grave, Martin Herrerias | . |
  
 ## Training meeting notes
 
