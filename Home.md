@@ -1,5 +1,7 @@
 This wiki is in place to manage all of the documentation for people in RIT involved in training.
 
+Testing PRs?
+
 ## Training resources
 A place to keep all of our documentation and useful links for training.
 
