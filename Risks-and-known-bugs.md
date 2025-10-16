@@ -3,7 +3,7 @@ This page is to collate 'wisdom', experience of problems we have faced during tr
 
 ### Jupyter instance for python training
 
-We are currently using [this](https://jupyter.its.manchester.ac.uk/) instance of jupyter, built and maintained by the ITS platforms engineering team. (Main contact rhiannon.allsopp@manchester.ac.uk as of October 2025)
+We are currently using [this](https://jupyter.its.manchester.ac.uk/) instance of jupyter, built and maintained by the ITS platforms engineering team. (Main contact rhiannon.allsopp@manchester.ac.uk, backup contact David.Cartwright@manchester.ac.uk, as of October 2025)
 
 * Sometimes this seems to randomly stop working and then won't let you connect. 
 **Workaround:** Go to [this link](https://jupyter.its.manchester.ac.uk/hub/home) and you should be able to stop and restart your jupyter server. You will then be able to reconnect.
