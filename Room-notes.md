@@ -2,9 +2,11 @@
 
 ### Good rooms
 
-- Ellen Wilkinson A2.7 - Used by Erdem 2025
-- Royce Hub building first-floor space - Used by Andy/Erdem (and others) 2024 
-- Sam Alexander A115 (and other one next door)- used for Nvidia training 2025, Jonny and Andy G
+| Room                                                                 | Usage                                      | Comfortable<br>Capacity |
+|----------------------------------------------------------------------|--------------------------------------------|----------------------|
+| Ellen Wilkinson A2.7                                                 | Used by Erdem (2025)                       ||
+| Royce Hub building first-floor space                                 | Used by Andy/Erdem (and others) (2024)     ||
+| Sam Alexander A115 (and other one next door)                         | Various training (2025) <br>Jonny/Andy G/Emma/Maryna |25|
 
 ### Bad rooms
 
