@@ -38,7 +38,7 @@ see [Instructor Training] and [Teaching Tips].
 
 
 ## Feedback and attendance
-
+(This section needs updating)
 Helpers are encouraged to give (constructive) feedback to the trainers.
 
 Feedback should also be solicited from the attendees,
@@ -52,6 +52,9 @@ https://goo.gl/forms/jcldhMnnjaigAQFZ2
 
 Marking those who haven't completed the feedback as 'failed to attend' seems to
 be the most reliable way to elicit a feedback form response.
+
+Qualtrics feedback form 2025:
+https://www.qualtrics.manchester.ac.uk/jfe/form/SV_bHKyepLscvyenCS
 
 ## Managing bookings
 
