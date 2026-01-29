@@ -39,6 +39,8 @@ see [Instructor Training] and [Teaching Tips].
 
 ## Feedback and attendance
 (This section needs updating)
+https://github.com/UoMResearchIT/Training/issues/8
+
 Helpers are encouraged to give (constructive) feedback to the trainers.
 
 Feedback should also be solicited from the attendees,
@@ -48,12 +50,18 @@ A short feedback questionnaire is to be completed by attendees,
 which can also be used to record attendance for the course.
 This should be processed by the trainer in the training catalogue.
 
-https://goo.gl/forms/jcldhMnnjaigAQFZ2
-
 Marking those who haven't completed the feedback as 'failed to attend' seems to
 be the most reliable way to elicit a feedback form response.
 
-Qualtrics feedback form 2025:
+Now, which survey to use? That's anyone's guess:
+
+#### Original survey (owner: Anja Le Blanc, used: 2021-today)
+https://www.qualtrics.manchester.ac.uk/jfe/form/SV_brr9SPm4OmObAgu
+
+#### Google Forms version (Owner: ???, used: ???)
+https://goo.gl/forms/jcldhMnnjaigAQFZ2
+
+#### (New) Qualtrics feedback form 2025 (Owner: ???, used: 2025?)
 https://www.qualtrics.manchester.ac.uk/jfe/form/SV_bHKyepLscvyenCS
 
 ## Managing bookings
