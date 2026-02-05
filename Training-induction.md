@@ -61,8 +61,9 @@ https://www.qualtrics.manchester.ac.uk/jfe/form/SV_brr9SPm4OmObAgu
 #### Google Forms version (Owner: ???, used: ???)
 https://goo.gl/forms/jcldhMnnjaigAQFZ2
 
-#### (New) Qualtrics feedback form 2025 (Owner: ???, used: 2025?)
+#### (New) Qualtrics feedback form 2025 (Owner: Emma/Jonny, used: 2025-today)
 https://www.qualtrics.manchester.ac.uk/jfe/form/SV_bHKyepLscvyenCS
+Only used on intro to python so far but supports other RIT courses
 
 ## Managing bookings
 
