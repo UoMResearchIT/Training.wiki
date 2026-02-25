@@ -10,6 +10,8 @@ A place to keep all of our documentation and useful links for training.
 ## Stats for past courses
 There is a [spreadsheet in the RIT Training OneDrive space](https://livemanchesterac.sharepoint.com/:x:/r/sites/UOM-ITS-Research-IT/Shared%20Documents/Training/Training%20attendee%20numbers.xlsx?d=wdf8404dc97f242fea81ad5a10942db4d&csf=1&web=1&e=OaywDp) with figures for 2023, 2024 and 2025 (WIP) that we can use to share numbers. This is tracking 'confirmed' status attendees, which I think is the best figure that we have available.
 
+Courses that have been run by RIT (or RCS) in the past are detailed in [retired lessons](https://github.com/UoMResearchIT/Training/wiki/Retired-lessons)
+
 ## Current lessons
 
 These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/professional-and-technical-development/digital-skills/research-computing/) as a central location everyone should be able to access.
@@ -25,9 +27,6 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |[Programming with MATLAB](https://uomresearchit.github.io/matlab-novice/)|[Repo](https://github.com/UoMResearchIT/matlab-novice)|[Register](http://app.manchester.ac.uk/RMATLABINT) (RMATLABINT) | Chris/Francisco |03/11/2025-04/11/2025, In Person |
 |[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person | 
 | Intro to HPC | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=5802&parentId=4) (RHPC) | George Leaver, Pen Richardson, Chris Grave | Tuesday 11/11/2025 10:00 - 16:00, Uni Place_5.210 |
-| Humanities - Introduction to iCSF & CSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=9763&parentId=4) (RHUMCOMPUTE) | RIT Platforms team | One event 2023 |
-| Introduction to the CIR Ecosystem and Interactive Computing using the iCSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=8665&parentId=4) (RICSF) | Christopher Grave, Pen Richardson, George Leaver | Last run 2020 |
-| R on CSF | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=10308&parentId=4) (RRCSF) | Chris Grave, Martin Herrerias | One event in 2024 |
  
 ## Training meeting notes
 
