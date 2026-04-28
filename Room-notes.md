@@ -12,7 +12,7 @@
 
 | Room                                                      | Usage                                      | Comfortable<br>Capacity         | Notes
 |-----------------------------------------------------------|--------------------------------------------|---------------------------------|-----------------------------------------------------------|
-| Alan Turing G110                                          | Used by Phil/Adrian (2026)                 |8 - 10 although movement<br>around the room is difficult<br>for those near the windows|Room gets very warm with no air circulation.<br>Requires the door to be propped open.<br>Catering can only be set up in the nearby main area, open to all.
+| Alan Turing G110                                          | Used by Phil/Adrian (2026)                 |8 - 10<br>Movement around the room is difficult for those near the windows|Room gets very warm with no air circulation.<br>Requires the door to be propped open.<br>Catering can only be set up in the nearby main area, open to all.
 
 ### Possible rooms
 
