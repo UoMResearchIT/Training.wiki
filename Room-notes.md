@@ -2,13 +2,17 @@
 
 ### Good rooms
 
-| Room                                                                 | Usage                                      | Comfortable<br>Capacity |
-|----------------------------------------------------------------------|--------------------------------------------|----------------------|
+| Room                                                                 | Usage                                      | Comfortable<br>Capacity 
+|----------------------------------------------------------------------|--------------------------------------------|-------------------------|
 | Ellen Wilkinson A2.7                                                 | Used by Erdem (2025)                       ||
 | Royce Hub building first-floor space                                 | Used by Andy/Erdem (and others) (2024)     ||
 | Sam Alexander A115 (and other one next door)                         | Various training (2025) <br>Jonny/Andy G/Emma/Maryna |25, 30 is<br> a squeeze|
 
 ### Bad rooms
+
+| Room                                                      | Usage                                      | Comfortable<br>Capacity | Notes
+|-----------------------------------------------------------|--------------------------------------------|-------------------------|-----------------------------------------------------------|
+| Alan Turing G110                                          | Used by Phil/Adrian (2026)                 |8 - 10 although movement<br>around the room is difficult<br>for those near the windows|Room gets very warm with no air circulation.<br>Requires the door to be propped open.<br>Catering can only be set up in the nearby main area, open to all.
 
 ### Possible rooms
 
