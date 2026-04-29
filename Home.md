@@ -28,15 +28,11 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Oliver/Francisco | 06/10/2025-07/10/2025, In Person | 
 | Intro to HPC | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=5802&parentId=4) (RHPC) | George Leaver, Pen Richardson, Chris Grave | Tuesday 11/11/2025 10:00 - 16:00, Uni Place_5.210 |
  
-## Training meeting notes
+## Monthly training meetings
 
-* Training leads meeting, 26th June 2025: [notes](Training-leads-meeting-4-‐-26th-June-2025)
-* Training leads meeting, 29th May 2025: [notes](Training-leads-meeting-3-‐-29th-May-2025)
-* Training leads meeting, 8th May 2025: [notes](Training-leads-meeting-2-‐-8th-May-2025)
-* Training leads meeting, 3rd April 2025: [notes](Training-leads-meeting-1-‐-3rd-April-2025)
+Meetings are held on Thursdays 9:30-10am every 4 weeks. Contact Sarah Jaffa to be added to the invite.
 
-https://github.com/UoMResearchIT/training/wiki/
-https://github.com/UoMResearchIT/training/wiki/
+[Notes from previous meetings are available](https://github.com/UoMResearchIT/Training/wiki/Monthly-training-meeting-notes)
 
 ## Past lesson repositories
 |Lesson|Repository|Registration page|Last ran on|
