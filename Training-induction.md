@@ -53,13 +53,14 @@ This should be processed by the trainer in the training catalogue.
 Marking those who haven't completed the feedback as 'failed to attend' seems to
 be the most reliable way to elicit a feedback form response.
 
-Now, which survey to use? That's anyone's guess:
+Now, which survey to use? [Discuss here](https://github.com/UoMResearchIT/Training/issues/53)
 
-#### Original survey (owner: Anja Le Blanc, used: 2021-today)
+#### Google Forms version (Owner: Gerard Capes, used: since 2017)
+https://goo.gl/forms/jcldhMnnjaigAQFZ2
+
+#### Qualtrics survey (owner: Anja Le Blanc, used: 2021-today)
 https://www.qualtrics.manchester.ac.uk/jfe/form/SV_brr9SPm4OmObAgu
 
-#### Google Forms version (Owner: ???, used: ???)
-https://goo.gl/forms/jcldhMnnjaigAQFZ2
 
 #### (New) Qualtrics feedback form 2025 (Owner: Emma/Jonny, used: 2025-today)
 https://www.qualtrics.manchester.ac.uk/jfe/form/SV_bHKyepLscvyenCS
