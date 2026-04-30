@@ -8,6 +8,12 @@
 | Royce Hub building first-floor space                                 | Used by Andy/Erdem (and others) (2024)     ||
 | Sam Alexander A115 (and other one next door)                         | Various training (2025) <br>Jonny/Andy G/Emma/Maryna |25, 30 is<br> a squeeze|
 
+### OK rooms
+
+| Room                                                      | Usage                                      | Comfortable<br>Capacity         | Notes
+|-----------------------------------------------------------|--------------------------------------------|---------------------------------|-----------------------------------------------------------|
+| Coupland 1, Turing                                          | Scott A-N, Andy G                 | <25 should be comfortable, 30 likely a squeeze | Room gets warm, but we were able to source a fan. Had difficulty connecting Mac to the AV. Otherwise good
+
 ### Bad rooms
 
 | Room                                                      | Usage                                      | Comfortable<br>Capacity         | Notes
