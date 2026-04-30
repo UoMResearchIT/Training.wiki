@@ -12,7 +12,7 @@
 
 | Room                                                      | Usage                                      | Comfortable<br>Capacity         | Notes
 |-----------------------------------------------------------|--------------------------------------------|---------------------------------|-----------------------------------------------------------|
-| Coupland 1, Turing                                          | Scott A-N, Andy G                 | <25 should be comfortable, 30 likely a squeeze | Room gets warm, but we were able to source a fan. Had difficulty connecting Mac to the AV. Otherwise good
+| Coupland 1, Turing                                          | Scott A-N, Andy G (April 2026)           | <25 should be comfortable, 30 likely a squeeze | Room gets warm, but we were able to source a fan. Had difficulty connecting Mac to the AV. Otherwise good
 
 ### Bad rooms
 
