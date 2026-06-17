@@ -21,7 +21,7 @@ Courses can run online (Zoom), or on campus, at the discretion of the trainer.
 - [ ] update the custom reminder email with Teams/room details (this is sent 1 week before the course)
 - [ ] move applicants from the waiting list onto the new event
 - [ ] find helpers for the course
-- [ ] create an Outlook calendar event *owned by the RSE shared calendar (rse-researchit@manchester.ac.uk) - new process as of June 2026*
+- [ ] create an Outlook calendar event **owned by the RSE shared calendar (rse-researchit@manchester.ac.uk) - new process as of June 2026**
 - [ ] invite helpers, instructors and ResearchITNews@manchester.ac.uk (and yourself if you want)
 - [ ] check for last-minute applicants (< 1 week before the event)
   and email them the details from the custom reminder email 
