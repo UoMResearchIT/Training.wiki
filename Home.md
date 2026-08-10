@@ -20,7 +20,7 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |----|----|----|----|---|
 |[Version Control with Git](https://gcapes.github.io/git-course)|[Repo](https://github.com/gcapes/git-course)|[Register](https://app.manchester.ac.uk/rgit) (RGIT) | Emma (backup Jonny) | . |
 |[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL) (RSHELL) |Erdem| 27th of October|
-|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Jonny (backup Emma)| . |
+|[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Jonny (backup Emma)| . | 01/10/27 + others
 |[Programming in Python](https://uomresearchit.github.io/Programming-With-Python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro) (RPYTHONPRO) | Andy (backup Doug/Emma)| . |
 |[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H (backup Francisco)  |. |
 |[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Francisco (backup Martin HA) | . | 
