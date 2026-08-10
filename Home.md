@@ -14,7 +14,7 @@ Courses that have been run by RIT (or RCS) in the past are detailed in [retired 
 
 ## Current lessons
 
-These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-development/learning-pathways/professional-and-technical-development/digital-skills/research-computing/) as a central location everyone should be able to access.
+These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-development/digital-capabilities/uni-systems/research-computing/) as a central location everyone should be able to access.
 
 |Lesson|Repository|Registration page (Training Catalogue code)|Lead| 2026/27 dates |
 |----|----|----|----|---|
@@ -22,7 +22,7 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |[Unix Shell](https://swcarpentry.github.io/shell-novice)|[Repo](https://github.com/swcarpentry/shell-novice)|[Register](https://app.manchester.ac.uk/RSHELL) (RSHELL) |Erdem| 27th of October|
 |[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Jonny (backup Emma)| . | 01/10/27 + others
 |[Programming in Python](https://uomresearchit.github.io/Programming-With-Python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro) (RPYTHONPRO) | Andy (backup Doug/Emma)| . |
-|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H (backup Francisco)  |. |
+|[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H (backup Francisco)  |16-17/9/26, 10-11/12/26 |
 |[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Francisco (backup Martin HA) | . | 
 | Intro to HPC | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=5802&parentId=4) (RHPC) | George Leaver, Pen Richardson, Chris Grave | . |
  
