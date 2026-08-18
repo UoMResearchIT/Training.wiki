@@ -23,7 +23,7 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
 |[Introduction to Python](https://swcarpentry.github.io/python-novice-inflammation/)|[Repo](https://swcarpentry.github.io/python-novice-inflammation/)|[Register](https://app.manchester.ac.uk/rpythonint) (RPYTHONINT) | Jonny (backup Emma)| 01/10/27 + others | 
 |[Programming in Python](https://uomresearchit.github.io/Programming-With-Python/)|[Repo](https://github.com/UoMResearchIT/programming_with_python/)|[Register](https://app.manchester.ac.uk/rpythonpro) (RPYTHONPRO) | Andy (backup Doug/Emma)| . |
 |[R for data analysis](https://uomresearchit.github.io/r-tidyverse-intro)|[Repo](https://github.com/UoMResearchIT/r-tidyverse-intro)|[Register](https://app.manchester.ac.uk/rrdata) (RRDATA) | Martin H (backup Francisco)  |17-18/9/26, 10-11/12/26 |
-|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Francisco (backup Martin HA) | . | 
+|[Intro to Docker](https://uomresearchit.github.io/docker-introduction/introduction.html)|[Repo](https://github.com/UoMResearchIT/docker-introduction)|[Register](http://app.manchester.ac.uk/RDOCKER) (RDOCKER)| Francisco (backup Martin HA) | 06/10/26 | 
 | Intro to HPC | Repo? | [Register](https://app.manchester.ac.uk/training/profile.aspx?unitid=5802&parentId=4) (RHPC) | George Leaver, Pen Richardson, Chris Grave | . |
  
 ## Monthly training meetings
