@@ -93,6 +93,7 @@ want to move them to.
 
 - Collect and charge microphone the day before if it's an on-campus event
 - Get some sticky notes if you're using them
+- Check the room in advance and bring extra power cables if required (available from the training locker, please ask for the code)
 - Check you have helpers, and that they are aware of this
 - Fill empty places from the waiting list when you get cancellations
 
