@@ -28,7 +28,7 @@ These are listed on [StaffNet](https://www.staffnet.manchester.ac.uk/talent-deve
  
 ## Monthly training meetings
 
-Meetings are held on Thursdays 9:30-10am every 4 weeks. Contact Sarah Jaffa to be added to the invite.
+Meetings are held on Thursdays 10-11am every 4 weeks. Contact Sarah Jaffa to be added to the invite.
 
 [Notes from previous meetings are available](https://github.com/UoMResearchIT/Training/wiki/Monthly-training-meeting-notes)
 
