@@ -6,6 +6,7 @@ A place to keep all of our documentation and useful links for training.
 * [Training Process info](Training-process) 
 * [Software Carpentries workshops](Software-Carpentries-workshops)
 * UoM funding for training development: [Innovation & Scholarship fund](https://www.staffnet.manchester.ac.uk/umitl/projects/innovation-and-scholarship-fund/)
+* [Notes on time required](https://github.com/UoMResearchIT/Training/wiki/Notes-on-timing)
 
 ## Stats for past courses
 There is a [spreadsheet in the RIT Training OneDrive space](https://livemanchesterac.sharepoint.com/:x:/r/sites/UOM-ITS-Research-IT/Shared%20Documents/Training/Training%20attendee%20numbers.xlsx?d=wdf8404dc97f242fea81ad5a10942db4d&csf=1&web=1&e=OaywDp) with figures for 2023, 2024 and 2025 (WIP) that we can use to share numbers. This is tracking 'confirmed' status attendees, which I think is the best figure that we have available.
