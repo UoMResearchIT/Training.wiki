@@ -7,6 +7,7 @@
 | Ellen Wilkinson A2.7                                                 | Used by Erdem (2025)                       ||
 | Royce Hub building first-floor space                                 | Used by Andy/Erdem (and others) (2024)     | ~30 (5-6 tables of 5-6 people |
 | Sam Alexander A115 (and other one next door)                         | Various training (2025) <br>Jonny/Andy G/Emma/Maryna |25, 30 is<br> a squeeze|
+| Simon 5.04                         | Intro to Python <br>Jonny/Emma/Sarah |~35-40?|
 
 ### OK rooms
 
